@@ -1,6 +1,7 @@
 # MVP Features
 
 ## Hosting on heroku
+* hosting on heroku
 
 ## Landing Page
 
@@ -16,4 +17,4 @@
 
 ## Bonus: Categories
 
-# Bonus: Favorites
+## Bonus: Favorites

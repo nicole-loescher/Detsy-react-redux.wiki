@@ -6,7 +6,7 @@
 
 ## Table of Contents:
 
-* [MVP feature list](https://github.com/nicole-loescher/Detsy-react-redux/wiki/MVP)
+* [MVP feature list](https://github.com/nicole-loescher/Detsy-react-redux/wiki/MVP-Feature-List)
 
 * [Database Schema](https://github.com/nicole-loescher/Detsy-react-redux/wiki/Database-Schema)
 

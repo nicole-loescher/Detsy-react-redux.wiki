@@ -1,6 +1,7 @@
 # Welcome to the Detsy Home Page!
 
 [Detsy live link](detsy-react.herokuapp.com)
+[Detsy ReadMe](https://github.com/nicole-loescher/Detsy-react-redux#readme)
 
 ### [Detsy](detsy-react.herokuapp.com) is an Etsy inspired clone that has a table top game twist. 
 
